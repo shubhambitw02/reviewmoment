@@ -1,0 +1,22 @@
+{
+  "name": "review-moment",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:sdk": "node --test integration/sdk.mjs integration/failure.mjs integration/truncated.mjs",
+    "test:controls": "node integration/controls.mjs && node integration/selection.mjs",
+    "check": "node cli.mjs check",
+    "demo": "node examples/checkout.mjs"
+  },
+  "dependencies": {
+    "@sentry/node": "10.78.2"
+  },
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Check whether the value displayed at click time matches the value the application handles.",
+  "exports": "./reviewmoment.mjs"
+}
