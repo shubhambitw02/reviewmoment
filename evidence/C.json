@@ -1,0 +1,53 @@
+[
+  {
+    "ms": 0,
+    "event": "start",
+    "state": 1,
+    "label": 1,
+    "attached": true
+  },
+  {
+    "ms": 120,
+    "event": "write",
+    "state": 1,
+    "label": 1,
+    "attached": true
+  },
+  {
+    "ms": 382,
+    "event": "accepted",
+    "state": 2,
+    "label": 2,
+    "attached": true
+  },
+  {
+    "ms": 700,
+    "event": "write",
+    "state": 2,
+    "label": 1,
+    "attached": true
+  },
+  {
+    "ms": 1008,
+    "event": "review",
+    "state": 2,
+    "label": 1,
+    "attached": true,
+    "handler": 2
+  },
+  {
+    "ms": 1754,
+    "event": "review",
+    "state": 2,
+    "label": 1,
+    "attached": true,
+    "handler": 2
+  },
+  {
+    "ms": 2150,
+    "event": "end",
+    "state": 2,
+    "label": 1,
+    "attached": true
+  }
+]
